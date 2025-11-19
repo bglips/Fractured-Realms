@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:jigsaw",
+
+  "start_pool": "thedigimod:nest_pools/wind_pool",
+
+  "size": 2,
+
+  "max_distance_from_center": 80,
+
+  "biomes": [
+    "minecraft:grove",
+    "minecraft:windswept_gravelly_hills",
+    "minecraft:stony_peaks",
+    "biomesoplenty:origin_valley",
+    "biomesoplenty:highland",
+    "biomesoplenty:redwood_forest",
+    "biomesoplenty:mediterranean_forest"
+  ],
+
+  "step": "surface_structures",
+
+  "start_height": {
+    "absolute": 0
+  },
+
+  "project_start_to_heightmap": "WORLD_SURFACE_WG",
+
+  "use_expansion_hack": false,
+
+  "spawn_overrides": {
+
+  }
+}

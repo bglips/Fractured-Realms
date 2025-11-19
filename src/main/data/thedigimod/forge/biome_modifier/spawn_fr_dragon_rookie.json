@@ -1,0 +1,25 @@
+{
+  "type": "thedigimod:add_tag_spawns",
+  "biomes": [
+    "biomesoplenty:volcano",
+    "biomesoplenty:volcanic_plains",
+    "biomesoplenty:tundra",
+    "biomesoplenty:tropics",
+    "biomesoplenty:aspen_glade",
+    "biomesoplenty:bog",
+    "biomesoplenty:dead_forest",
+    "biomesoplenty:old_growth_dead_forest",
+    "biomesoplenty:dryland",
+    "biomesoplenty:field",
+    "biomesoplenty:grassland",
+    "biomesoplenty:hot_springs",
+    "biomesoplenty:lush_desert",
+    "biomesoplenty:lush_savanna",
+    "biomesoplenty:origin_valley",
+    "biomesoplenty:seasonal_forest"
+  ],
+  "weight": 16,
+  "minCount": 1,
+  "maxCount": 8,
+  "entity_tag": "thedigimod:spawns/dragon_rookie"
+}

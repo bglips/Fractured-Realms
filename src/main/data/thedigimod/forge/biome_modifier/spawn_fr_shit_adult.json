@@ -1,0 +1,15 @@
+{
+  "type": "thedigimod:add_tag_spawns",
+  "biomes": [
+    "biomesoplenty:wetland",
+    "biomesoplenty:marsh",
+    "biomesoplenty:fungal_jungle",
+    "biomesoplenty:floodplain",
+    "biomesoplenty:bog",
+    "biomesoplenty:bayou"
+  ],
+  "weight": 16,
+  "minCount": 2,
+  "maxCount": 4,
+  "entity_tag": "thedigimod:spawns/shit_adult"
+}

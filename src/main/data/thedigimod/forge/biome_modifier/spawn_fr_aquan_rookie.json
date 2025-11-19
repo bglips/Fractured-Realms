@@ -1,0 +1,24 @@
+{
+  "type": "thedigimod:add_tag_spawns",
+  "biomes": [
+    "biomesoplenty:auroral_garden",
+    "biomesoplenty:bayou",
+    "biomesoplenty:cold_desert",
+    "biomesoplenty:floodplain",
+    "biomesoplenty:hot_springs",
+    "biomesoplenty:marsh",
+    "biomesoplenty:muskeg",
+    "biomesoplenty:dune_beach",
+    "biomesoplenty:snowblossom_grove",
+    "biomesoplenty:snowy_coniferous_forest",
+    "biomesoplenty:snowy_fir_clearing",
+    "biomesoplenty:snowy_maple_woods",
+    "biomesoplenty:wetland",
+    "biomesoplenty:wintry_origin_valley",
+    "biomesoplenty:tropics"
+  ],
+  "weight": 16,
+  "minCount": 1,
+  "maxCount": 8,
+  "entity_tag": "thedigimod:spawns/aquan_rookie"
+}

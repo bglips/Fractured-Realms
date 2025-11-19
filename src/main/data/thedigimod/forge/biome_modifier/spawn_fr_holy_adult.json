@@ -1,0 +1,33 @@
+{
+  "type": "thedigimod:add_tag_spawns",
+  "biomes": [
+    "biomesoplenty:wetland",
+    "biomesoplenty:old_growth_woodland",
+    "biomesoplenty:tropics",
+    "biomesoplenty:seasonal_forest",
+    "biomesoplenty:pumpkin_patch",
+    "biomesoplenty:scrubland",
+    "biomesoplenty:redwood_forest",
+    "biomesoplenty:rainforest",
+    "biomesoplenty:prairie",
+    "biomesoplenty:origin_valley",
+    "biomesoplenty:orchard",
+    "biomesoplenty:mystic_grove",
+    "biomesoplenty:mediterranean_forest",
+    "biomesoplenty:maple_woods",
+    "biomesoplenty:lush_savanna",
+    "biomesoplenty:lavender_field",
+    "biomesoplenty:jacaranda_glade",
+    "biomesoplenty:moor",
+    "biomesoplenty:floodplain",
+    "biomesoplenty:coniferous_forest",
+    "biomesoplenty:fir_clearing",
+    "biomesoplenty:bog",
+    "biomesoplenty:aspen_glade",
+    "biomesoplenty:bayou"
+  ],
+  "weight": 10,
+  "minCount": 1,
+  "maxCount": 6,
+  "entity_tag": "thedigimod:spawns/holy_adult"
+}
